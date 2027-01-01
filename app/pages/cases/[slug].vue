@@ -64,8 +64,10 @@
 	<main v-if="item" class="flex flex-col items-center gap-24 w-full">
 		<!-- Header -->
 		<section class="flex flex-col w-full max-w-178">
-			<h1 class="mb-6">{{ item.title }}</h1>
-			<VueTags v-if="item.tags?.length" class="mb-6" :list="item.tags" />
+			<span class="flex w-full gap-2 justify-between md:items-center mb-6 flex-col md:flex-row">
+				<h1 class="">{{ item.title }}</h1>
+				<VueTags v-if="item.tags?.length" class="" :list="item.tags" />
+			</span>
 			<p class="mb-6">{{ item.description }}</p>
 			<hr class="mb-6 border-dashed text-base-content/12">
 			<div class="flex justify-between">
