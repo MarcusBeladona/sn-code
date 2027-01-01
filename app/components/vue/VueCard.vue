@@ -10,7 +10,7 @@
 			<SanityImage :asset-id="item.thumb.asset._ref" format="webp" class="w-full h-auto group-hover:scale-102 transition duration-300" />
 		</figure>
 
-		<span class="flex pt-2 flex-col">
+		<span class="flex pt-2 flex-col gap-1">
 			<!-- <Icon name="ph:text-align-left" class="text-black/30 group-hover:text-black transition duration-300" /> -->
 			<span class="flex w-full gap-2 justify-between items-center">
 				<h5>{{ item.title }}</h5>
